@@ -1,0 +1,31 @@
+name: Refresh public sports events
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - scripts/sync-sports.mjs
+      - .github/workflows/sports-events.yml
+  schedule:
+    - cron: '17 * * * *'
+permissions:
+  contents: write
+concurrency:
+  group: sports-events-feed
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Validate current public streams
+        run: node scripts/sync-sports.mjs
+      - name: Publish only sports data
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- sports/events.json sports/events.m3u
+          if ! git diff --cached --quiet; then
+            git commit -m 'Refresh available sports events'
+            git push
+          fi
