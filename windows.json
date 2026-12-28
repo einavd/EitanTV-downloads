@@ -3,17 +3,40 @@
   "media": {
     "available": true,
     "applicationId": "il.eitantv.media",
-    "version": "0.1.13",
-    "url": "https://github.com/einavd/EitanTV-downloads/releases/download/v0.1.13/EitanTV-Media-Setup-0.1.13-x64.exe",
-    "sha256": "4fa450113f78e80d88925e45c90feef37a9a2177a4e5b6515918ecc6f8d792c6",
-    "size": 112066529
+    "version": "0.1.46",
+    "url": "https://github.com/einavd/EitanTV-downloads/releases/download/v0.1.46/EitanTV-Media-Setup-0.1.46-x64.exe",
+    "sha256": "6e8f938e3d1b9946fe393d158073eef9322fbb37cd76f3abf920270813610eb8",
+    "size": 134636312,
+    "notes": "בקשת הרשאת מיקרופון לחיפוש קולי.",
+    "mediaTools": {
+      "version": "9.0.2",
+      "license": "LGPL-2.1-or-later",
+      "sourceSha256": "7edeb70f7c92c7466860b7e1912e5c2f13f5248249ebfb045cc7be360ec7e9bc",
+      "sourceUrl": "https://github.com/einavd/EitanTV-downloads/releases/download/v0.1.44/ffmpeg-9.0.2-source.tar.gz",
+      "noticesUrl": "https://github.com/einavd/EitanTV-downloads/releases/download/v0.1.44/FFmpeg-9.0.2-notices.zip"
+    }
   },
   "studio": {
     "available": true,
     "applicationId": "il.eitantv.studio",
-    "version": "0.1.13",
-    "url": "https://github.com/einavd/EitanTV-downloads/releases/download/v0.1.13/EitanTV-Studio-Setup-0.1.13-x64.exe",
-    "sha256": "84b8cd1f06b619fbd115281bd47d896c4f27daa4eb448cbd8b9a2e361d164fe5",
-    "size": 112067202
+    "version": "0.1.45",
+    "url": "https://github.com/einavd/EitanTV-downloads/releases/download/v0.1.45/EitanTV-Studio-Setup-0.1.45-x64.exe",
+    "sha256": "f9a45adad57786d3cc9aa821631fb6480dad9c4e8321b2dac09c8ff65e30ea60",
+    "size": 134491925,
+    "notes": "Timeline previews and chapter skipping.",
+    "mediaTools": {
+      "version": "9.0.2",
+      "license": "LGPL-2.1-or-later",
+      "sourceSha256": "7edeb70f7c92c7466860b7e1912e5c2f13f5248249ebfb045cc7be360ec7e9bc",
+      "sourceUrl": "https://github.com/einavd/EitanTV-downloads/releases/download/v0.1.44/ffmpeg-9.0.2-source.tar.gz",
+      "noticesUrl": "https://github.com/einavd/EitanTV-downloads/releases/download/v0.1.44/FFmpeg-9.0.2-notices.zip"
+    }
+  },
+  "mediaTools": {
+    "version": "9.0.2",
+    "license": "LGPL-2.1-or-later",
+    "sourceSha256": "7edeb70f7c92c7466860b7e1912e5c2f13f5248249ebfb045cc7be360ec7e9bc",
+    "sourceUrl": "https://github.com/einavd/EitanTV-downloads/releases/download/v0.1.19/ffmpeg-9.0.2-source.tar.gz",
+    "noticesUrl": "https://github.com/einavd/EitanTV-downloads/releases/download/v0.1.19/FFmpeg-9.0.2-notices.zip"
   }
 }

@@ -3,23 +3,35 @@
   "phone": {
     "available": true,
     "applicationId": "il.eitantv.media",
-    "versionCode": 6,
-    "versionName": "0.1.5",
-    "url": "https://github.com/einavd/EitanTV-downloads/releases/download/android-v0.1.5/EitanTV-Phone-0.1.5.apk",
-    "sha256": "718e79bf7554a4f4e4febb29a60a69176d3c31f5fb0c3f28f8bfb462c623cc5e",
-    "size": 25952,
+    "versionCode": 113,
+    "versionName": "0.2.105",
+    "url": "https://github.com/einavd/EitanTV-downloads/releases/download/v0.2.105/EitanTV-Phone-0.2.105.apk",
+    "sha256": "d2128c84a34000f99f698adafb88b7ab98feb1c5b5702c12b3f6792dea5ffe1e",
+    "size": 47365846,
     "signerCertificateSha256": "3b5d410d0cd12b95987a58c36e4c9fc20a6adde8b783143777da8c4872fde7cd",
-    "notes": "תיקון Back: יציאה ממסך מלא בלי לסגור באותה לחיצה את הנגן. בממשק המקוון תוקן חידוש וידאו לאחר חזרה מהרקע ונוסף Eitangram דרך מחשב אישי באותו חשבון. עדכון במקום עם אותה חתימה; ללא הרשאות נוספות. נדרשת בדיקה במכשיר אמיתי."
+    "notes": "חיפוש קולי ישירות מתוך EitanTV בטלפון ובטלוויזיה.",
+    "personalTelegramLiveIncluded": true,
+    "physicalAcceptance": false,
+    "continuityAcceptance": "pending",
+    "liveEligibleABI": "arm64-v8a",
+    "liveEligibleProcessBits": 64,
+    "liveMinSDK": 26
   },
   "tv": {
     "available": true,
     "applicationId": "il.eitantv.media.tv",
-    "versionCode": 6,
-    "versionName": "0.1.5",
-    "url": "https://github.com/einavd/EitanTV-downloads/releases/download/android-v0.1.5/EitanTV-TV-0.1.5.apk",
-    "sha256": "77d13abdd17ae890fa33723e8c2fabe3133b1ce6980c9782ff8ded35dcf50043",
-    "size": 26256,
+    "versionCode": 113,
+    "versionName": "0.2.105",
+    "url": "https://github.com/einavd/EitanTV-downloads/releases/download/v0.2.105/EitanTV-TV-0.2.105.apk",
+    "sha256": "f32c05942015d40152a0eb037a8884438b62ea0d7204040e48f67b2f77fe1f71",
+    "size": 46788424,
     "signerCertificateSha256": "3b5d410d0cd12b95987a58c36e4c9fc20a6adde8b783143777da8c4872fde7cd",
-    "notes": "תיקון Back: יציאה ממסך מלא בלי לסגור באותה לחיצה את הנגן. בממשק המקוון תוקן חידוש וידאו לאחר חזרה מהרקע ונוסף Eitangram דרך מחשב אישי באותו חשבון. עדכון במקום עם אותה חתימה; ללא הרשאות נוספות. נדרשת בדיקה במכשיר אמיתי."
-  }
+    "notes": "חיפוש קולי ישירות מתוך EitanTV בטלפון ובטלוויזיה.",
+    "personalTelegramLiveIncluded": true,
+    "liveEligibleABI": "armeabi-v7a",
+    "liveEligibleProcessBits": 32,
+    "physicalAcceptance": false,
+    "continuityAcceptance": "pending"
+  },
+  "offerChannel": "stable"
 }
